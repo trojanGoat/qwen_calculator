@@ -56,6 +56,10 @@ assets/
   icon.png           # App icon
 ```
 
+## Support
+
+This project is free. If it helps you, you can [buy me a coffee](https://buymeacoffee.com/jrazon). Thank you!
+
 ## License
 
 MIT
